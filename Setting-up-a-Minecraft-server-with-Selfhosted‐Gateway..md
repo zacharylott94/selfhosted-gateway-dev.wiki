@@ -1,4 +1,3 @@
-# Setting up a Minecraft server with Selfhosted-Gateway
 This is a small step-by-step guide for a common use case for the Selfhosted-Gateway.
 
 First, follow the steps in the README to get the Selfhosted-Gateway of the system up and ready to create links. You can find that [here.](https://github.com/zacharylott94/selfhosted-gateway-dev?tab=readme-ov-file#gateway)
